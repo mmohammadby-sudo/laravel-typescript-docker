@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile | Deloitte Professional</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#f1f5f9] font-sans antialiased text-[#002237] selection:bg-[#86bc25] selection:text-white">
+
+  <nav class="bg-[#002237] text-white sticky top-0 z-50 shadow-lg border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 flex justify-between items-center h-20">
+      <div class="text-2xl font-black italic uppercase tracking-tighter">
+        Deloitte<span class="text-[#86bc25]">.</span>
+      </div>
+      <div class="hidden md:flex space-x-10 text-[11px] font-bold uppercase tracking-widest">
+        <a href="#skillsSection" class="hover:text-[#86bc25] transition-colors">Skills</a>
+        <a href="#experience-section" class="hover:text-[#86bc25] transition-colors">Experience</a>
+        <a href="#education-section" class="hover:text-[#86bc25] transition-colors">Education</a>
+        <a href="#interests" class="hover:text-[#86bc25] transition-colors">Projects</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-[#002237] text-white py-28 px-6 border-b-8 border-[#86bc25]">
+    <div class="max-w-5xl mx-auto">
+      <h1 id="welcome" class="text-6xl md:text-8xl font-black mb-6 uppercase tracking-tighter leading-tight">Loading...</h1>
+      <h3 id="title" class="text-2xl md:text-3xl font-light text-slate-300"></h3>
+      <div class="mt-8 flex items-center space-x-2 text-slate-400 font-bold tracking-widest text-xs uppercase">
+        <span class="text-[#86bc25] text-xl">📍</span>
+        <span id="location"></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-24 bg-[#f1f5f9] px-6">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-16">
+      <div class="border-l-8 border-[#002237] pl-8">
+          <p class="text-3xl font-extrabold uppercase leading-none text-[#002237]">Personal Perspective<span class="text-[#86bc25]">.</span></p>
+      </div>
+      <div class="md:col-span-2">
+          <p id="summary" class="text-slate-600 leading-relaxed text-2xl font-light italic border-b border-slate-200 pb-8"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skillsSection" class="py-24 bg-[#002237] px-6 border-y border-[#86bc25]">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-xs font-black text-[#86bc25] uppercase tracking-[0.3em] mb-12 text-center">Skills</h2>
+      <ul id="skills" class="flex flex-wrap gap-4 justify-center"></ul>
+    </div>
+  </section>
+
+  <section id="experience-section" class="py-32 bg-[#002237] px-6 text-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-black mb-20 uppercase tracking-tighter border-l-8 border-[#86bc25] pl-8 select-none">Experience</h2>
+      <div id="experience-list" class="space-y-8">
+          </div>
+    </div>
+  </section>
+
+  <section id="education-section" class="py-32 bg-[#002237] px-6 border-y border-white/5">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-black mb-20 text-white uppercase tracking-tighter border-l-8 border-[#86bc25] pl-8 select-none">Academic Foundation</h2>
+      <div id="education-list" class="space-y-8">
+          </div>
+    </div>
+  </section>
+
+  <section id="interests" class="py-32 bg-[#f1f5f9] px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-5xl font-black uppercase text-center mb-20 text-[#002237]"> Projects<span class="text-[#86bc25]">.</span></h2>
+      <div id="interests-list" class="grid md:grid-cols-3 gap-12">
+          </div>
+    </div>
+  </section>
+
+  <footer class="bg-[#002237] py-20 text-center text-slate-500 border-t border-white/5">
+    <div class="text-2xl font-black text-white mb-4 italic">DELOITTE<span class="text-[#86bc25]">.</span></div>
+    <p class="text-[10px] uppercase tracking-[0.5em] font-bold">&copy; 2025 MAIS Profile</p>
+  </footer>
+
+  <script type="module" src="./dist/welcome.js"></script>
+</body>
+</html>
